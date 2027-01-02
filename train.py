@@ -1,4 +1,3 @@
-"""Run once on your PC with Flight_Fare.xlsx in this folder."""
 import re
 from importlib.metadata import version
 
